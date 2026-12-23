@@ -23,5 +23,10 @@
     "name": "route-validation.csv",
     "sha256": "fb1cbb7d43731e79120d1b8e664e41187febb908c288ef264843fd873148ff45",
     "bytes": 291
+  },
+  {
+    "name": "technical-reproduction.zip",
+    "sha256": "80b0943237e4a0cff0d4e44145fa66fc2fb502d5ab5955f8b928ae7a1ea5c4ac",
+    "bytes": 67762
   }
 ]
