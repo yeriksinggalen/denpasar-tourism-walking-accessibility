@@ -1,0 +1,27 @@
+[
+  {
+    "name": "citywide-sensitivity.csv",
+    "sha256": "56f17dbb9d034c01b403f05a8e2a65fcb4718c7c42fcea257928b43b51ca6f4e",
+    "bytes": 15324
+  },
+  {
+    "name": "district-coverage.csv",
+    "sha256": "4ed1a28acc9d801778dde29192c6f9ece5aa0f075dc274f0f32699502e6aba86",
+    "bytes": 6358
+  },
+  {
+    "name": "euclidean-benchmark.csv",
+    "sha256": "35e9138c5970693045cb0b11edc61703ab7d1984f454f0743deb2ad6332aebc4",
+    "bytes": 5843
+  },
+  {
+    "name": "population-calibration.csv",
+    "sha256": "7243450b84fa32d2ca79bc46bfa0f7d84d204dc9c88dc92dee410c1c67b9f596",
+    "bytes": 1137
+  },
+  {
+    "name": "route-validation.csv",
+    "sha256": "fb1cbb7d43731e79120d1b8e664e41187febb908c288ef264843fd873148ff45",
+    "bytes": 291
+  }
+]

@@ -1,0 +1,5 @@
+group,network,valid_routes,minimum_network_minus_nearest_euclidean_m,violations_less_than_minus_1m
+residential,strict,10104,0.687982970579128,0
+residential,inclusive,10132,0.9033170627058666,0
+accommodation,strict,584,7.719004530933859,0
+accommodation,inclusive,589,7.719004530933859,0
