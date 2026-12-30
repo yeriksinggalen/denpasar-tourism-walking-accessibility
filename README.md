@@ -7,3 +7,6 @@ Map image pixels were copied from the publication QGIS exports; identity-bearing
 The reviewed, anonymized technical reproduction ZIP contains source acquisition instructions, analytical scripts, provenance, QA, and aggregates. It omits raw source databases and credentials. The portable pipeline has not been independently rerun from scratch. Confirm repository owner/profile and git metadata do not compromise blind review before public distribution; this local folder has no Git metadata.
 
 Model caveats: distance bands are not observed journey times. Unknown route and snap-rejected categories are not confirmed inaccessible. No local sidewalk condition, wheelchair accessibility, occupancy, demand, or visitor flows were observed.
+
+
+The interactive geographic explorer uses four separately licensed [OSM reference districts (ODbL)](geo/BOUNDARY_LICENSE.txt) in WGS84 and the existing public aggregate district values; original analytical RTRW geometry remains separate and is not redistributed. Browser implementation uses vendored Leaflet (BSD license). No business, residential or destination point records have been added.

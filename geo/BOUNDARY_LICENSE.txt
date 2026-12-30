@@ -1,0 +1,9 @@
+# Denpasar district display geometry
+
+© OpenStreetMap contributors, Open Database License (ODbL) 1.0. See https://www.openstreetmap.org/copyright and https://opendatacommons.org/licenses/odbl/1-0/ .
+
+Geographic reference database: archived Geofabrik Nusa Tenggara OSM extract dated 22 December 2026. Source: https://download.geofabrik.de/asia/indonesia/nusa-tenggara.html ; SHA-256 of original archived PBF: `e9d50e84787184655c5642454e21ef5951c444852bec59d2aa132f6efac568ed`. Extracted with GDAL 3.13.3 OSM driver using `boundary = 'administrative' AND name LIKE '%Denpasar%'`, then retained the four level-6 district relations, exact matching district names; IDs: Denpasar Barat 20447244, Denpasar Selatan 7789826, Denpasar Timur 7789824, Denpasar Utara 7789825. All five candidate multipolygons (including excluded city relation 7789828) passed ST_IsValid using GDAL SQLite spatial SQL; four display districts retained. WGS84 longitude/latitude, RFC7946 GeoJSON, geometry neither simplified nor edited.
+
+This display-only database is separately licensed ODbL and distinct from the original municipal RTRW analytical boundary. District coverage values are the existing public author-derived aggregate outcomes from district-coverage.csv/data.js; no analytical values recalculated, no point coordinates or private study records disclosed. The district names provide a display join; polygon area does not determine the results. GeoJSON and equivalent browser JS contain only the OSM boundary database, no study measurements.
+
+Download: [GeoJSON](denpasar-districts-odbl.geojson). ODbL applies to the boundary database, not automatically to separate research-authored content. Leaflet 1.9.4 browser source distributed separately under its included BSD license.
