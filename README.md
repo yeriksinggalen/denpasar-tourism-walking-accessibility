@@ -10,3 +10,8 @@ Model caveats: distance bands are not observed journey times. Unknown route and 
 
 
 The interactive geographic explorer uses four separately licensed [OSM reference districts (ODbL)](geo/BOUNDARY_LICENSE.txt) in WGS84 and the existing public aggregate district values; original analytical RTRW geometry remains separate and is not redistributed. Browser implementation uses vendored Leaflet (BSD license). No business, residential or destination point records have been added.
+
+
+## Public evidence compendium
+
+[Preview and freely download the public appendix PDF](appendix/public-evidence-compendium.pdf). It maps appendix categories to public source-derived outputs; the original confidential reviewer files and protected third-party evidence are excluded.
